@@ -1,6 +1,6 @@
 ## Books
 
-![sf city](sf_pixels.jpg)
+![sf city](sf_books.jpg)
 
 Here is a list of books I've read and enjoyed.
 
