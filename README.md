@@ -7,9 +7,9 @@ I'm Julian Martinez, @julianeon on most platforms. I'm an independent consultant
 
 I've done technical support for Square at [Block](https://www.linkedin.com/in/julianeon/) and at Apollo GraphQL, Ripple and PagerDuty, mostly developer focused.
 
-At my consultancy, Excelsitor, I did project management and created landing pages and software prototypes for Currentcoin, a cryptocurrency funded by Korean investors.
+At my consultancy, Excelsitor, I did project management and created landing pages + software prototypes for Currentcoin, a cryptocurrency funded by Korean investors.
 
-I own several small online businesses hosted on AWS. To support them I often write JavaScript code and use AI API's, especially Claude and OpenRouter. If you look at my commit history you'll see: it's a lot.
+I own several small online businesses hosted on AWS. To support them I often write JavaScript code and use AI API's, especially Claude and OpenRouter. If you look at my commit history you will see: it's a lot.
 
 You can read my [repo guide](repo_guide.md) to learn more about my GitHub code and see [examples](https://javascriptpage.com/react-svelte-pitch-deck-app-comparison) of my writing on my [JavaScriptPage](https://javascriptpage.com) site. 
 
