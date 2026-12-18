@@ -7,15 +7,15 @@ I'm Julian Martinez, @julianeon on most platforms. I'm an independent consultant
 
 I've done technical support for Square at [Block](https://www.linkedin.com/in/julianeon/) and at Apollo GraphQL, Ripple and PagerDuty, mostly developer focused.
 
-At my consultancy, Excelsitor, I did project management and created collateral, landing pages and software prototypes for Currentcoin, a cryptocurrency funded by a Korean investment group.
+At my consultancy, Excelsitor, I did project management and created landing pages and software prototypes for Currentcoin, a cryptocurrency funded by Korean investors.
 
-I own several small online businesses hosted on AWS. To support them I often write JavaScript code and use AI API's, especially OpenRouter and Google Gemini.
+I own several small online businesses hosted on AWS. To support them I often write JavaScript code and use AI API's, especially Claude and OpenRouter. If you look at my commit history you'll see: it's a lot.
 
 You can read my [repo guide](repo_guide.md) to learn more about my GitHub code and see [examples](https://javascriptpage.com/react-svelte-pitch-deck-app-comparison) of my writing on my [JavaScriptPage](https://javascriptpage.com) site. 
 
 Languages I've used: [JavaScript](repo_guide.md), [Python](https://github.com/julianeon/slackbot), Go, [Rust](https://github.com/julianeon/moodtracker/tree/main), [Lisp](https://gist.github.com/julianeon/11f71c1a860c292b1699a9f75a6c3e0e) and C.
 
-I'm [Linux Essentials](https://www.lpi.org/our-certifications/exam-010-objectives) certified. I'm proficient with the command line and bash.
+I'm proficient with the command line & bash and [Linux Essentials](https://www.lpi.org/our-certifications/exam-010-objectives) certified. 
 
 
 ## Interests 
