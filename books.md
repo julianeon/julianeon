@@ -22,11 +22,11 @@ For psychology, Barrett's How Emotions Are Made is a future classic. I like East
 
 ### Fiction
 
-I'm a big fan of Philip K. Dick, especially The Man In The High Castle and Ubik.
+I'm a fan of Philip K. Dick, especially The Man In The High Castle and Ubik.
 
-A close second favorite would be Greg Egan. Try The Best of Greg Egan or his novel Schild's Ladder.
+A close second for me would be Greg Egan. Try The Best of Greg Egan or his novel Schild's Ladder.
 
-Two top books I rarely see mentioned are Bodard's Obsidian & Blood series and Garfinkel's All Of An Instant.
+Two top books I rarely see mentioned, which I loved, are Bodard's Obsidian & Blood series and Garfinkel's All Of An Instant.
 
 For contemporary fiction, I like Otessa Mosefeghi, Tai Lin and Hari Kunzru.
 
