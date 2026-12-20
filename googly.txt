@@ -1,0 +1,31 @@
+This Job Is Yours (thisjobisyours.com) has a strong programmatic SEO foundation with clean URLs and dynamic market summaries, though it faces major risks around content duplication, crawl bloat, and thin aggregated job listings.
+
+What Works Well (Strengths)
+
+• Dynamic Data Summaries on Category Pages. Pages like /recruiter-jobs and /remote-jobs-worldwide generate real-time statistical intros (e.g., "26 open roles at 18 companies right now. 11 are fully remote. 7 list a salary; the typical posted range is $105K–$176K"). This provides unique, helpful data that differentiates the page from raw job feeds and appeals to both search engines and AI search tools.
+• High-Intent Programmatic Landing Pages. The site targets long-tail, high-converting search queries via clean, keyword-rich slugs such as /high-paying-remote-jobs, /tech-jobs-that-dont-require-a-degree, /remote-jobs-worldwide, and /entry-level-tech-jobs.
+• Hub-and-Spoke Internal Linking. Category pages cross-link tightly to related roles, company hubs (/companies), salary trackers, and daily digests (/digest), efficiently passing link equity down to deeper taxonomy pages.
+• Freshness Signals. Clear posting timestamps (e.g., 12/17/26) and weekday update messaging send strong freshness signals, which are critical for job-related search intent.
+
+Critical SEO Risks & Weaknesses
+
+• Massive Duplicate Content & Cannibalization. On the homepage alone, identical roles (such as "Business Operations and Growth Lead" at Airbnb or multiple identical "Head of TA Planning & Strategy" listings at Anduril) appear repeatedly. Furthermore, overlapping taxonomy pages like /today, /selected, /digest, and /software-engineer-jobs display the exact same job blocks, creating internal keyword cannibalization.
+• Thin / Scraped Individual Job Pages. Every listing links directly to the employer's own application page with a short truncated snippet. Because Google heavily penalizes low-value aggregator pages that merely mirror third-party ATS (Applicant Tracking System) listings without unique editorial value, indexing individual job URLs can trigger site-wide quality filters.
+• Missing Editorial & Informational Content. Currently, the site relies almost entirely on transactional job feeds. There are no informational guides, interview prep resources, or company hiring breakdowns to capture top-of-funnel organic traffic or earn natural editorial backlinks.
+• Minor Polish & Hygiene Issues.
+	• Typos in dynamic text. Automated summaries contain grammatical errors like "at 18 companys right now" instead of "companies".
+	• Unnormalized company slugs. In some lists, company names render as raw slugs (Andurilindustries, Bee-talents, Galaxydigitalservices) rather than clean display names.
+	• Generic image alt text. The top logo bar repeats "Company logo" 16 times, missing an easy opportunity for entity association with major employers like Anthropic, SpaceX, and Stripe.
+
+Priority Action Plan
+
+
+Priority	Action Item	SEO Impact
+1. High	noindex expired & thin individual job pages	Prevents crawl budget waste and protects the domain from Google's thin-affiliate/aggregator penalties while letting category pages rank.
+2. High	Consolidate overlapping feed pages	Set canonical tags or differentiate /today, /selected, and /digest so they don't compete against your main /category-jobs pages.
+3. Medium	Add JobPosting Schema & unique salary data	Ensures eligibility for Google for Jobs rich results on active listings and strengthens entity signals on /salaries and /companies.
+4. Medium	Build supporting editorial content	Publish data-backed hiring reports (leveraging your hiring tracker data) to attract natural backlinks from tech newsletters and journalists.
+5. Low	Fix dynamic pluralization & logo alt attributes	Clean up "companys" typos, normalize company names, and update logo alt tags to "Hiring at [Company Name]".
+
+Would you like to dive deeper into any specific area, such as:
+Technical schema markup (JobPosting JSON-LD)Content & blog topic ideas to build backlinksProgrammatic page templates for salary and company hubs?
