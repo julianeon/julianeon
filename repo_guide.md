@@ -43,10 +43,6 @@ For easier access, I'm linking repos with demos and JavaScriptPage writeups (whe
 
 psychedelic-eye: [demo](http://psychedelic-eye.s3-website-us-east-1.amazonaws.com), [code](https://github.com/julianeon/psychedlic-eye), [writeup](https://javascriptpage.com/react-psychedelic-eye-art) (demo best viewed on desktop - turn your phone sideways on mobile).
 
-pitch-deck-react: [demo](http://pitch-deck-react.s3-website-us-east-1.amazonaws.com/), [code](https://github.com/julianeon/pitch-deck-react/), [writeup](https://javascriptpage.com/react-svelte-pitch-deck-app-comparison).
-
-pitch-deck-svelte: [demo](http://pitch-deck-svelte.s3-website-us-east-1.amazonaws.com/), [code](https://github.com/julianeon/pitch-deck-svelte/), [writeup](https://javascriptpage.com/react-svelte-pitch-deck-app-comparison).
-
 blog-basic-react: [demo](https://blog-basic.s3.amazonaws.com/index.html), [code](https://github.com/julianeon/blog-basic-react), [writeup](https://javascriptpage.com/building-simple-blog-using-react).
 
 react-state-router: [demo](http://reactstate.s3-website-us-east-1.amazonaws.com/), [code](https://github.com/julianeon/react-state-router), [writeup](https://javascriptpage.com/react-state-routing).
